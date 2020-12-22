@@ -1,7 +1,7 @@
 # FPTL
 * [Данные][data]
 * [Операции композиции][operation]
-* [Функции][function]
+* [Функциональные уравнения][function]
 * [Функции стандартных библиотек][standartfunction]
 * [Функционалы][functional]
 * [Схема][scheme]
